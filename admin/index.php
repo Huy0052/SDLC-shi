@@ -1,5 +1,5 @@
 <?php
-// Comment by <huy>: Hello from the team!
+// Comment by <huy>: HÍ!
 require "../includes/db.php";
 require_once __DIR__ . "/../includes/workflows.php";
 require_role(["Admin"]);
